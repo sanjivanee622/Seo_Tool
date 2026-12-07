@@ -1,0 +1,16 @@
+PRODUCT SEO STUDIO — QUICK START
+
+1. Install Python 3.10+ from https://www.python.org/downloads/
+2. Install Ollama from https://ollama.com/download
+3. Open PowerShell and run:
+   ollama pull qwen2.5:3b
+4. Extract this ZIP.
+5. Open PowerShell inside the extracted folder.
+6. Run:
+   py -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+   streamlit run app.py
+7. Upload a product PDF and enter the product model.
+
+Read README.md for full instructions and troubleshooting.

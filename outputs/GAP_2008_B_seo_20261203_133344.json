@@ -1,0 +1,41 @@
+{
+  "product_name": "Biogas Analyzer",
+  "model": "GAP 2008 B",
+  "focus_keyphrase": "biogas analyzer",
+  "seo_title": "biogas analyzer - GAP 2008 B",
+  "meta_description": "Compact and intelligent biogas analyzer for continuous monitoring of biogas production. Features include automatic operation, continuous display, and data logging.",
+  "slug": "biogas-analyzer-gap-2008-b",
+  "h1": "Compact and Intelligent Biogas Analyzer - GAP 2008 B",
+  "intro": "The GAP 2008 B is a compact and intelligent biogas analyzer designed for continuous surveillance of biogas production. It features automatic operation, continuous display, and data logging.",
+  "product_description_html": "<p>The GAP 2008 B is a biogas analyzer designed for continuous surveillance of biogas production. It features automatic operation, continuous display, and data logging.</p>\n<p>It is designed for process surveillance of the fermentation of bio-gases, optimization of the calorific value, protection of the gas turbines from high-hydrogen sulphide concentrations, and quality control of biogas fed into commercial gas distribution network.</p>\n<p>The analyzer is equipped with a rechargeable battery with charger, a graphic LCD display, and an RS-232 output. It also includes an inbuilt pump for sucction sampling and an ABS high impact plastic housing.</p>\n<p>The analyzer can measure methane (CH₄), residual oxygen (O₂), carbon dioxide (CO₂), and hydrogen sulphide (H₂S) in the gas stream simultaneously or singularly. It is intrinsically safe and has a long life rechargeable battery.</p>\n<p>The analyzer is designed for applications such as biogas process surveillance, gas engine monitoring, methane yield, and quality control of biogas fed into commercial gas distribution network.</p>",
+  "short_description_html": "<div class=\"woocommerce-product-details__short-description\">\nThe GAP 2008 B is a biogas analyzer designed for continuous surveillance of biogas production. It features automatic operation, continuous display, and data logging.</div>",
+  "specifications_html": "<table>\n<thead>\n<tr>\n<th>Parameter</th>\n<th>Sensor</th>\n<th>RANGE</th>\n<th>RESOLUTION</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>CH₄</td>\n<td>IR</td>\n<td>0–100% V/V</td>\n<td>0.1%</td>\n</tr>\n<tr>\n<td>H₂</td>\n<td>TCD</td>\n<td>0–100% V/V</td>\n<td>0.1%</td>\n</tr>\n<tr>\n<td>CO₂</td>\n<td>IR</td>\n<td>0–100% V/V</td>\n<td>0.1%</td>\n</tr>\n<tr>\n<td>O₂</td>\n<td>EC</td>\n<td>0–25% V/V</td>\n<td>0.1%</td>\n</tr>\n<tr>\n<td>H₂S</td>\n<td>EC</td>\n<td>0–1000 / 0–5000 ppm</td>\n<td>1 PPM</td>\n</tr>\n</tbody>\n</table>",
+  "image_guidance": [
+    {
+      "placement": "hero",
+      "suggested_visual": "https://example.com/gap-2008-b-hero.jpg",
+      "alt_text": "Example of the GAP 2008 B biogas analyzer in use"
+    },
+    {
+      "placement": "product",
+      "suggested_visual": "https://example.com/gap-2008-b-product.jpg",
+      "alt_text": "Example of the GAP 2008 B biogas analyzer"
+    },
+    {
+      "placement": "specifications",
+      "suggested_visual": "https://example.com/gap-2008-b-specifications.jpg",
+      "alt_text": "Example of the specifications of the GAP 2008 B biogas analyzer"
+    },
+    {
+      "placement": "applications",
+      "suggested_visual": "https://example.com/gap-2008-b-applications.jpg",
+      "alt_text": "Example of the applications of the GAP 2008 B biogas analyzer"
+    }
+  ],
+  "sku": "GAP-2008-B",
+  "please_check": [],
+  "source_notes": [
+    "The product model is GAP 2008 B.",
+    "The product name is Biogas Analyzer."
+  ]
+}

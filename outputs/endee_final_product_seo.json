@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "product_name": "",
+      "model": "FEM 940",
+      "focus_keyphrase": "portable handheld gas analyzer",
+      "focus_keyphrase_word_count": 4,
+      "synonyms": [
+        "handheld gas detector",
+        "portable gas monitor",
+        "compact gas analyzer"
+      ],
+      "seo_title": "Portable Handheld Gas Analyzer | FEM 940 | Endee Engineers",
+      "seo_title_character_count": 58,
+      "slug": "portable-handheld-gas-analyzer-fem-940",
+      "meta_description": "Endee offers the FEM 940, a portable handheld gas analyzer for efficient combustion evaluation and optimization. Reduce fuel consumption and operating costs with this economical solution.",
+      "meta_description_character_count": 187,
+      "h1": "Portable Handheld Gas Analyzer | FEM 940",
+      "intro": "Endee markets the FEM 940, a compact, portable and user-friendly instrument designed to evaluate and optimize combustion efficiency in boilers and furnaces. It helps reduce fuel consumption and operating costs, offering an economical solution with a quick return on investment.",
+      "product_description_html": "<p style=\"font-size: 20px; font-weight: 500; line-height: 1.6; margin-bottom: 16px;\">Portable Handheld Gas Analyzer | FEM 940</p>\n<p style=\"font-size: 20px; font-weight: 500; line-height: 1.6; margin-bottom: 16px;\">Endee offers the FEM 940, a portable handheld gas analyzer for efficient combustion evaluation and optimization. It helps reduce fuel consumption and operating costs, offering an economical solution with a quick return on investment.</p>\n<p style=\"font-size: 20px; font-weight: 500; line-height: 1.6; margin-bottom: 16px;\">Key Features of the Portable Handheld Gas Analyzer:</p>\n<ul>\n<li><strong>Sturdy Chromel Alumel Thermocouple:</strong> Suitable for up to 1000°C, 600°C for FEM 940.</li>\n<li><strong>User Selectable Fuels:</strong> Oil, Coal, Gas.</li>\n<li><strong>Discrete LEDs:</strong> Indicate FAULTS, FUELS, Operation Status, Parameter on Display.</li>\n<li><strong>Automatic Self Calibration:</strong> Begins with every start-up with fresh air aspirated instead of gas sample.</li>\n<li><strong>Automatic Self Check:</strong> Displays specific percentage efficiency of the selected fuel with aspirated fresh air.</li>\n<li><strong>Sturdy Stainless Steel Sampling Probe:</strong> With extension tubing for ease of measurement.</li>\n<li><strong>Inline Filter:</strong> Disposable easy to replace filter element.</li>\n<li><strong>Compact Aluminum Housing:</strong> Designed for maintenance-free operation.</li>\n</ul>\n<p style=\"font-size: 20px; font-weight: 500; line-height: 1.6; margin-bottom: 16px;\">Applications of the FEM 940:</p>\n<ul>\n<li><strong>Boilers:</strong> Evaluate and optimize combustion efficiency.</li>\n<li><strong>Furnaces:</strong> Reduce fuel consumption and operating costs.</li>\n<li><strong>Industrial Processes:</strong> Optimize combustion in various industrial applications.</li>\n</ul>\nFor product details or to request a quote, <a href=\"https://www.endee-engineers.com/contact-us/\" rel=\"noopener\">contact us</a>.",
+      "short_description_html": "<p style=\"font-size: 20px; font-weight: 500; line-height: 1.6; margin-bottom: 16px;\">Portable Handheld Gas Analyzer | FEM 940</p> <p style=\"font-size: 20px; font-weight: 500; line-height: 1.6; margin-bottom: 16px;\">Endee offers the FEM 940, a portable handheld gas analyzer for efficient combustion evaluation and optimization. It helps reduce fuel consumption and operating costs, offering an economical solution with a quick return on investment.</p> <p style=\"font-size: 20px; font-weight: 500; line-height: 1.6; margin-bottom: 16px;\">Key Features:</p> <ul> <li>Sturdy Chromel Alumel Thermocouple for up to 1000°C, 600°C.</li> <li>User-selectable fuels: Oil, Coal, Gas.</li> <li>Discrete LEDs for fault, fuel, and status indication.</li> <li>Automatic self-calibration and self-check.</li> </ul> <p style=\"font-size: 20px; font-weight: 500; line-height: 1.6; margin-bottom: 16px;\">Applications:</p> <ul> <li>Boilers and furnaces.</li> <li>Optimize combustion efficiency.</li> </ul></p>",
+      "short_description_word_count": 76,
+      "image_alt_texts": [
+        "FEM 940 portable handheld gas analyzer front view",
+        "FEM 940 portable handheld gas analyzer display close-up",
+        "FEM 940 portable handheld gas analyzer in use",
+        "FEM 940 portable handheld gas analyzer probe"
+      ],
+      "sku": "FEM940",
+      "sku_variants": [],
+      "product_identifier": "MPN: FEM940",
+      "please_check": [
+        "Note: Images shown are indicative only. Specifications and features may vary with application. There may be changes over time due to continuous development process."
+      ],
+      "source_notes": [
+        "Read the catalogue for product identity, model, and overview only. Do not use specification table values, numbers, ranges, units, gases, ratings, or technical specification data anywhere in the generated content. Never invent technical specifications, gases, ranges, certifications, numbers, materials, accessories, or performance claims. Do not generate a specification table. If catalogue information conflicts, list the conflict under Please check. Never silently resolve conflicting specifications."
+      ]
+    }
+  ]
+}
